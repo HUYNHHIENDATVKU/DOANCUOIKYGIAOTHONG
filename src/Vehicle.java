@@ -3,8 +3,11 @@ public class Vehicle {
     private final String id;        // mã phương tiện,ko dc thay doi khi khoi tao
     private String brand;           // thương hiệu
     private double rentalPrice;     // giá thuê mỗi ngày
-    private boolean isAvailable;    // trạng thái
-
+    private boolean isAvailable;// trạng thái
+    // Dùng khi khôi phục trạng thái từ database
+    void setAvailable(boolean available) {
+        this.isAvailable = available;
+    }
     // Constructor: giá thuê phải > 0
     public Vehicle(String id, String brand, double rentalPrice) {
         if (rentalPrice <= 0) {
